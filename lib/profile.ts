@@ -63,7 +63,11 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: "Frameworks",
-    items: [{ name: "Spring Boot", icons: ["spring"] }],
+    items: [
+      { name: "Spring Boot", icons: ["spring"] },
+      { name: ".NET", icons: ["dotnet"] },
+      { name: "NUnit", icons: ["nunit"] },
+    ],
   },
   {
     category: "Infra / Tools",
@@ -85,10 +89,10 @@ export const career: CareerItem[] = [
     period: "2023年11月 – 現在",
     title: hidden("KT8zPTU2NTQyOT8OejY/KTQb5P69wOa+1ea/8Pq8"),
     projects: [
-      "PC・スマートフォン・タブレットのキッティング",
-      "某メーカー系IT企業の新入社員教育（サブ講師）",
-      "航空関連システムの開発・改修・テスト",
       "大手金融業向けバッチシステム開発",
+      "航空関連システムの開発・改修・テスト",
+      "某メーカー系IT企業の新入社員教育（サブ講師）",
+      "PC・スマートフォン・タブレットのキッティング",
     ],
   },
   {
@@ -137,12 +141,12 @@ export const projects: Project[] = [
   },
 ];
 
-// 新しいものを上に書く
+// 古いものを上に書く
 export const certifications: Certification[] = [
   {
-    date: "2026年9月",
-    name: "JP1認定エンジニア",
-    issuer: "日立製作所",
+    date: "2025年4月",
+    name: "Oracle Certified Java Programmer, Silver SE 11",
+    issuer: "Oracle",
   },
   {
     date: "2026年9月",
@@ -150,9 +154,9 @@ export const certifications: Certification[] = [
     issuer: "Amazon Web Services",
   },
   {
-    date: "2025年4月",
-    name: "Oracle Certified Java Programmer, Silver SE 11",
-    issuer: "Oracle",
+    date: "2026年9月",
+    name: "JP1認定エンジニア",
+    issuer: "日立製作所",
   },
 ];
 
