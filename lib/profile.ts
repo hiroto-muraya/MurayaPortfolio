@@ -21,8 +21,8 @@ export type Article = {
   type: string;
   // 掲載媒体
   source: string;
-  // 記事の内容の説明。社名を含めないこと(検索にヒットさせないため)
-  summary: string;
+  // 記事タイトル。社名の部分は hidden() で指定し、文字列とつなげて並べる
+  title: (string | Hidden)[];
   date: string;
   href: string;
 };
@@ -184,12 +184,16 @@ export const links: Link[] = [
   },
 ];
 
-// 掲載記事(新しいものを上に書く)。summary には社名を含めないこと
+// 掲載記事(新しいものを上に書く)。タイトル中の社名は hidden() にすること
 export const articles: Article[] = [
   {
     type: "Interview",
     source: "Wantedly",
-    summary: "社員インタビュー：SIerから転職し、開発エンジニアになるまで",
+    title: [
+      "「開発がしたい」SIerから転職して、",
+      hidden("8dm54di56dm5+Ni5"),
+      "でエンジニアになった話",
+    ],
     date: "2026年12月",
     href: "https://www.wantedly.com/companies/company_6567221/post_articles/1108343",
   },
