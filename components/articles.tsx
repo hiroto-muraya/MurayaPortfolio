@@ -1,3 +1,4 @@
+import { HiddenText } from "@/components/hidden-text";
 import { Section } from "@/components/section";
 import { articles } from "@/lib/profile";
 
@@ -23,7 +24,13 @@ export function Articles() {
                   </span>
                 </span>
                 <span className="mt-3 block font-medium text-foreground leading-relaxed sm:text-lg">
-                  {article.summary}
+                  {article.title.map((part) =>
+                    typeof part === "string" ? (
+                      part
+                    ) : (
+                      <HiddenText key={part.hidden} encoded={part.hidden} />
+                    ),
+                  )}
                 </span>
                 <span className="mt-3 inline-block font-mono text-accent text-sm underline-offset-4 group-hover:underline">
                   記事を読む ↗
