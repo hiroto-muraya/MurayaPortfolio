@@ -16,6 +16,17 @@ export type SkillGroup = {
 export type Hidden = { hidden: string };
 export const hidden = (encoded: string): Hidden => ({ hidden: encoded });
 
+export type Article = {
+  // 記事の種類(例: Interview)
+  type: string;
+  // 掲載媒体
+  source: string;
+  // 記事の内容の説明。社名を含めないこと(検索にヒットさせないため)
+  summary: string;
+  date: string;
+  href: string;
+};
+
 export type CareerItem = {
   period: string;
   title: string | Hidden;
@@ -170,5 +181,16 @@ export const links: Link[] = [
     label: "Mail",
     href: "mailto:muraya.hiroto619@gmail.com",
     handle: "muraya.hiroto619@gmail.com",
+  },
+];
+
+// 掲載記事(新しいものを上に書く)。summary には社名を含めないこと
+export const articles: Article[] = [
+  {
+    type: "Interview",
+    source: "Wantedly",
+    summary: "社員インタビュー：SIerから転職し、開発エンジニアになるまで",
+    date: "2026年12月",
+    href: "https://www.wantedly.com/companies/company_6567221/post_articles/1108343",
   },
 ];
