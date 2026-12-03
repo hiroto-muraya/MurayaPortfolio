@@ -24,6 +24,8 @@
 }
 
 html {
+  /* 画面幅いっぱいの装飾(山並み)で横スクロールが出ないように */
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: 4rem;
 }

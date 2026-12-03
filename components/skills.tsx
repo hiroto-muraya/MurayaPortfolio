@@ -3,7 +3,7 @@ import { skillGroups } from "@/lib/profile";
 
 export function Skills() {
   return (
-    <Section id="skills" index="01" title="Skills">
+    <Section id="skills" index="01" title="Skills" noBorder>
       <div className="grid gap-6 sm:grid-cols-3">
         {skillGroups.map((group) => (
           <div

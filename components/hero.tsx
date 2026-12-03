@@ -1,9 +1,11 @@
+import Image from "next/image";
 import { externalLinkProps } from "@/lib/link";
 import { links, profile } from "@/lib/profile";
+import avatar from "@/public/images/avatar.png";
 
 export function Hero() {
   return (
-    <div id="top" className="py-24 sm:py-32">
+    <div id="top" className="relative pt-24 pb-44 sm:pt-32 sm:pb-52">
       <p className="mb-6 font-mono text-muted text-sm">
         <span className="text-accent">$</span> whoami
       </p>
@@ -14,7 +16,7 @@ export function Hero() {
         <p className="mt-2 text-lg text-muted">{profile.nameJa}</p>
       )}
       <p className="mt-6 font-mono text-accent">{profile.role}</p>
-      <ul className="mt-10 flex flex-wrap gap-3 font-mono text-sm">
+      <ul className="relative z-10 mt-10 flex flex-wrap gap-3 font-mono text-sm">
         {links.map((link) => (
           <li key={link.href}>
             <a
@@ -27,6 +29,21 @@ export function Hero() {
           </li>
         ))}
       </ul>
+
+      {/* ドット絵の山並み(画面幅いっぱいに横に繰り返す) */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-0 left-1/2 -z-10 h-32 w-screen -translate-x-1/2 bg-[url('/images/mountains.png')] bg-[length:auto_100%] bg-bottom bg-repeat-x [image-rendering:pixelated] sm:h-44"
+      />
+      {/* ドット絵のキャラクター */}
+      <Image
+        src={avatar}
+        alt=""
+        aria-hidden="true"
+        unoptimized
+        priority
+        className="pointer-events-none absolute right-0 bottom-1 h-40 w-auto [image-rendering:pixelated] sm:right-4 sm:h-52"
+      />
     </div>
   );
 }

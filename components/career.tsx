@@ -19,7 +19,7 @@ export function Career() {
             </h3>
             {item.projects && (
               <div className="mt-3">
-                <p className="font-mono text-muted text-xs">案件</p>
+                <p className="font-mono text-muted text-xs">Projects</p>
                 <ul className="mt-1 space-y-1 text-muted text-sm">
                   {item.projects.map((project) => (
                     <li key={project} className="flex gap-3">
