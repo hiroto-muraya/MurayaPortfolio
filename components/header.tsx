@@ -3,6 +3,7 @@ const navItems = [
   { href: "#career", label: "career" },
   { href: "#projects", label: "projects" },
   { href: "#certifications", label: "certs" },
+  { href: "#articles", label: "articles" },
 ];
 
 export function Header() {

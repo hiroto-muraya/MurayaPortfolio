@@ -1,3 +1,4 @@
+import { Articles } from "@/components/articles";
 import { Career } from "@/components/career";
 import { Certifications } from "@/components/certifications";
 import { Header } from "@/components/header";
@@ -16,6 +17,7 @@ export default function Home() {
         <Career />
         <Projects />
         <Certifications />
+        <Articles />
       </main>
       <footer className="border-border border-t py-8 text-center font-mono text-muted text-xs">
         © {profile.name}
