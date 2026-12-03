@@ -34,7 +34,7 @@ export function HiddenText({ encoded, className }: Props) {
       const ratio = window.devicePixelRatio || 1;
 
       ctx.font = font;
-      const width = Math.ceil(ctx.measureText(text).width) + 2;
+      const width = Math.ceil(ctx.measureText(text).width);
       const height = Math.ceil(fontSize * 1.5);
 
       canvas.width = width * ratio;
