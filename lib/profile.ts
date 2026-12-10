@@ -169,6 +169,11 @@ export const certifications: Certification[] = [
     name: "JP1認定エンジニア",
     issuer: "日立製作所",
   },
+  {
+    date: "2026年12月",
+    name: "JSTQB認定テスト技術者資格 Foundation Level",
+    issuer: "JSTQB",
+  },
 ];
 
 export const links: Link[] = [
