@@ -42,7 +42,7 @@ export function Hero() {
         aria-hidden="true"
         unoptimized
         priority
-        className="pointer-events-none absolute right-0 bottom-1 h-40 w-auto [image-rendering:pixelated] sm:right-4 sm:h-52"
+        className="walk-in pointer-events-none absolute right-0 bottom-1 h-40 w-auto [image-rendering:pixelated] sm:right-4 sm:h-52"
       />
     </div>
   );
