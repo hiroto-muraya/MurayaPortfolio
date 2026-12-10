@@ -57,7 +57,7 @@ export type Link = {
 };
 
 export const profile = {
-  name: "Hiroto Muraya",
+  name: "Muraya Hiroto",
   nameJa: "", // TODO: 漢字表記を載せる場合は入力（空なら非表示）
   role: "Backend Engineer",
 };
@@ -186,6 +186,11 @@ export const links: Link[] = [
     label: "Mail",
     href: "mailto:muraya.hiroto619@gmail.com",
     handle: "muraya.hiroto619@gmail.com",
+  },
+  {
+    label: "note",
+    href: "https://note.com/hitto0000/portal",
+    handle: "hitto0000",
   },
 ];
 
