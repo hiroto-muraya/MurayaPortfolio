@@ -140,13 +140,13 @@ export const projects: Project[] = [
     highlights: [
       "7テーブル構成のDB設計と、全テーブルへのRLS適用",
       "マイページ・山検索・登山計画などのAPI実装",
+      "Netlifyへのデプロイ・リリースと、リリース後の保守・改修",
     ],
-    status: "Coming Soon",
+    status: "Released",
     links: [
       {
-        label: "開発環境を見る",
-        href: "https://roaring-queijadas-0d0d68.netlify.app/",
-        note: "現在は開発中の環境です。正式リリースは Coming Soon。",
+        label: "MauFin を開く",
+        href: "https://maufin.netlify.app/",
       },
     ],
   },
