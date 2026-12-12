@@ -18,7 +18,7 @@ Murayaの個人サイト(ポートフォリオ)。スキル、経歴、個人開
   - `// TODO` が付いている箇所は仮の内容。本人に確認してから差し替える
 - `components/` — セクションごとのコンポーネント(header, hero, skills, career, projects, certifications, articles, section)
 - `public/icons/` — スキル欄のアイコン(SVG)。言語・ツールは devicon(MIT)から取得、.NET は simple-icons(CC0)の公式ロゴ、NUnit は公式ドキュメント(nunit/docs)のロゴ、SQL・JP1 は汎用アイコンを自作
-- `public/images/` — ページ上部の装飾(ドット絵の山並み `mountains.png`、キャラ `avatar.png`)
+- `public/images/` — ページ上部の装飾(ドット絵の山並み `mountains.png`、キャラ `avatar.png`)と、個人開発のアプリアイコン(`maufin-icon.png`)
 - `app/page.tsx` — セクションを並べるだけ
 
 ## デザイン方針

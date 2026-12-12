@@ -35,6 +35,8 @@ export type CareerItem = {
 
 export type Project = {
   name: string;
+  // アプリのアイコン(public 配下のパス)
+  icon?: string;
   summary: string;
   role: string;
   stack: string[];
@@ -124,6 +126,7 @@ export const career: CareerItem[] = [
 export const projects: Project[] = [
   {
     name: "MauFin",
+    icon: "/images/maufin-icon.png",
     summary:
       "山の検索から、登山候補の登録、登山計画の作成、計画書のPDF出力、写真付きの登山記録まで行える登山計画・記録Webアプリケーション。",
     role: "バックエンド担当（2人チーム）",
