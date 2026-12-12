@@ -10,8 +10,18 @@ export function Projects() {
             key={work.name}
             className="rounded-lg border border-border bg-surface p-6 sm:p-8"
           >
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <h3 className="flex items-center gap-3 font-bold text-2xl text-foreground">
+                {work.icon && (
+                  // biome-ignore lint/performance/noImgElement: small static app icon
+                  <img
+                    src={work.icon}
+                    alt=""
+                    width={48}
+                    height={48}
+                    className="h-12 w-12 rounded-xl shadow-sm"
+                  />
+                )}
                 {work.name}
                 {work.status && (
                   <span className="rounded-full border border-border bg-background px-2.5 py-0.5 font-medium font-mono text-muted text-xs">
