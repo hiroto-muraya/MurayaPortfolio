@@ -11,13 +11,15 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main className="mx-auto w-full max-w-4xl flex-1 px-6">
+      <main className="w-full flex-1">
         <Hero />
-        <Skills />
-        <Career />
-        <Projects />
-        <Certifications />
-        <Articles />
+        <div className="mx-auto w-full max-w-4xl px-6">
+          <Skills />
+          <Career />
+          <Projects />
+          <Certifications />
+          <Articles />
+        </div>
       </main>
       <footer className="border-border border-t py-8 text-center font-mono text-muted text-xs">
         © {profile.name}
