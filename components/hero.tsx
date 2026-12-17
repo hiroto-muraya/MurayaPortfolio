@@ -1,19 +1,13 @@
-import Image from "next/image";
 import { externalLinkProps } from "@/lib/link";
 import { links, profile } from "@/lib/profile";
-import avatar from "@/public/images/avatar.png";
 
 export function Hero() {
   return (
     // 外側の枠を画面幅いっぱいにして overflow-hidden で装飾のはみ出しを切る。
     // (はみ出しがあると、スマホのブラウザがページ全体を横に広げてしまうため)
     <div id="top" className="relative overflow-hidden">
-      {/* ドット絵の山並み(画面幅いっぱいに横に繰り返す) */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-[url('/images/mountains.png')] bg-[length:auto_100%] bg-bottom bg-repeat-x [image-rendering:pixelated] sm:h-44"
-      />
-      <div className="relative mx-auto max-w-4xl px-6 pt-24 pb-44 sm:pt-32 sm:pb-52">
+      {/* 最初の画面いっぱいの高さにして、画面下の山並み(MountainBackdrop)と雷鳥が見える余白を取る */}
+      <div className="relative mx-auto min-h-[calc(100svh-3.5rem)] max-w-4xl px-6 pt-24 pb-44 sm:pt-32 sm:pb-52">
         <p className="mb-6 font-mono text-muted text-sm">
           <span className="text-accent">$</span> whoami
         </p>
@@ -37,16 +31,6 @@ export function Hero() {
             </li>
           ))}
         </ul>
-
-        {/* ドット絵のキャラクター */}
-        <Image
-          src={avatar}
-          alt=""
-          aria-hidden="true"
-          unoptimized
-          priority
-          className="walk-in pointer-events-none absolute right-6 bottom-1 h-40 w-auto [image-rendering:pixelated] sm:right-10 sm:h-52"
-        />
       </div>
     </div>
   );
