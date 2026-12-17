@@ -89,6 +89,7 @@ export const skillGroups: SkillGroup[] = [
       { name: "Git", icons: ["git"] },
       { name: "GitHub", icons: ["github"] },
       { name: "GitLab", icons: ["gitlab"] },
+      { name: "SVN", icons: ["subversion"] },
       { name: "Jenkins", icons: ["jenkins"] },
       { name: "JP1/AJS3", icons: ["jp1"] },
       { name: "PostgreSQL", icons: ["postgresql"] },
