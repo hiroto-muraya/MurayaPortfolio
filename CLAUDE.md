@@ -17,8 +17,10 @@ Murayaの個人サイト(ポートフォリオ)。スキル、経歴、個人開
 - `lib/profile.ts` — サイトに表示する内容はすべてここ。文章や経歴の変更はこのファイルだけで済むようにする
   - `// TODO` が付いている箇所は仮の内容。本人に確認してから差し替える
 - `components/` — セクションごとのコンポーネント(header, hero, skills, career, projects, certifications, articles, section)
+  - `mountain-backdrop.tsx` — 画面下に固定したドット絵の山並み(ページ全体の背景)
+  - `raicho.tsx` — カーソル(スマホはタップ)を追って飛ぶ雷鳥。立体モデルを canvas に網点で描く。本文より後ろのレイヤー
 - `public/icons/` — スキル欄のアイコン(SVG)。言語・ツールは devicon(MIT)から取得、.NET は simple-icons(CC0)の公式ロゴ、NUnit は公式ドキュメント(nunit/docs)のロゴ、SQL・JP1 は汎用アイコンを自作
-- `public/images/` — ページ上部の装飾(ドット絵の山並み `mountains.png`、キャラ `avatar.png`)と、個人開発のアプリアイコン(`maufin-icon.png`)
+- `public/images/` — 山並みのタイル `mountains.png`、個人開発のアプリアイコン `maufin-icon.png`。`avatar.png`(人のキャラ)は現在ページでは未使用
 - `app/page.tsx` — セクションを並べるだけ
 
 ## デザイン方針
