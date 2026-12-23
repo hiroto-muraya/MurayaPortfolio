@@ -27,10 +27,17 @@ export type Article = {
   href: string;
 };
 
+export type Award = {
+  year: string;
+  name: string;
+};
+
 export type CareerItem = {
   period: string;
   title: string | Hidden;
   projects?: string[];
+  // 在籍中の社内表彰(新しいものを上に書く)
+  awards?: Award[];
 };
 
 export type Project = {
@@ -107,6 +114,10 @@ export const career: CareerItem[] = [
       "航空関連システムの開発・改修・テスト",
       "某メーカー系IT企業の新入社員教育（サブ講師）",
       "PC・スマートフォン・タブレットのキッティング",
+    ],
+    awards: [
+      { year: "2026", name: "年間MVP" },
+      { year: "2025", name: "資格取得賞" },
     ],
   },
   {
