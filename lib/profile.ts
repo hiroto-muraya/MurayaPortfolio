@@ -170,6 +170,11 @@ export const projects: Project[] = [
 // 古いものを上に書く
 export const certifications: Certification[] = [
   {
+    date: "2020年11月",
+    name: "CGエンジニア検定 ベーシック",
+    issuer: "CG-ARTS",
+  },
+  {
     date: "2025年4月",
     name: "Oracle Certified Java Programmer, Silver SE 11",
     issuer: "Oracle",
