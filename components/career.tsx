@@ -30,6 +30,24 @@ export function Career() {
                 </ul>
               </div>
             )}
+            {item.awards && (
+              <div className="mt-4">
+                <p className="font-mono text-muted text-xs">Awards</p>
+                <ul className="mt-2 flex flex-wrap gap-2">
+                  {item.awards.map((award) => (
+                    <li
+                      key={award.name}
+                      className="flex items-center gap-2 rounded border border-border bg-surface px-3 py-1.5 text-sm"
+                    >
+                      <span className="font-mono text-muted text-xs">
+                        {award.year}
+                      </span>
+                      <span className="text-foreground">{award.name}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </li>
         ))}
       </ol>
