@@ -116,7 +116,7 @@ export const career: CareerItem[] = [
       "PC・スマートフォン・タブレットのキッティング",
     ],
     awards: [
-      { year: "2026", name: "年間MVP" },
+      { year: "2026", name: "年間MVP賞" },
       { year: "2025", name: "資格取得賞" },
     ],
   },
